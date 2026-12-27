@@ -1,90 +1,123 @@
 <div align="center">
 
-<a href="https://orbixstudio.dev/"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:06B6D4,100:F97316&height=220&section=header&text=The%20Coder%20%26amp%3B%20Dude&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Games%20and%20tools%20that%20run%20in%20your%20browser&descSize=20&descAlignY=58" alt="The Coder & Dude: games and tools that run in your browser" /></a>
+<a href="https://orbixstudio.dev/"><img width="100%" src="./banner.svg" alt="The Coder" /></a>
 
-### I build 3D games, creative tools and game engines that open in a browser tab.
+<img align="left" width="64" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="" />
+<img align="right" width="64" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f47e/512.gif" alt="" />
 
-No installs. No sign-up. Free. It all lives at **[orbixstudio.dev](https://orbixstudio.dev/)**.
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=8B5CF6&center=true&vCenter=true&width=460&height=45&lines=I+build+3D+games;I+build+creative+tools;I+build+game+engines;It+all+runs+in+your+browser" alt="I build 3D games, creative tools and game engines that run in your browser" />
+
+Free. No installs. No sign-up.
+
+**[orbixstudio.dev](https://orbixstudio.dev/)**
+
+<a href="https://orbixstudio.dev/"><img width="56" src="https://orbixstudio.dev/icon-192.png" alt="Orbix Studio logo" /></a>
 
 [![Play the games](https://img.shields.io/badge/Play_the_games-7C3AED?style=for-the-badge)](https://orbixstudio.dev/games/)
-[![Orbix Studio](https://img.shields.io/badge/Orbix_Studio-0891B2?style=for-the-badge)](https://orbixstudio.dev/)
 [![Docs](https://img.shields.io/badge/Docs-EA580C?style=for-the-badge)](https://docs.orbixstudio.dev/)
 [![YouTube](https://img.shields.io/badge/YouTube-DC2626?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@TechGodsDen)
 
 </div>
 
-## 🎮 Games
+<img align="right" width="56" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" alt="" />
 
-<a href="https://blockparty.orbixstudio.dev/"><img width="100%" src="https://orbixstudio.dev/assets/products/blockparty.jpg" alt="BlockParty gameplay" /></a>
-
-**BlockParty** is a blocky multiplayer sandbox with 15 modes, including Infection, Bed Wars, Sky Wars, Capture the Flag, Hide & Seek, Parkour and Survival.<br />
-**[▶ Play](https://blockparty.orbixstudio.dev/)** · [Code](https://github.com/krishnasaigaruda/blockparty)
+## <img width="28" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" alt="" /> Games
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://stormfallseason2.orbixstudio.dev/stormfall"><img width="100%" src="https://orbixstudio.dev/assets/clips/hd/s2.jpg" alt="Stormfall Season 2: Deep Tide gameplay" /></a>
-      <br /><b>Stormfall Season 2: Deep Tide</b><br />
-      A tropical battle royale with 50-player matches, coral reefs, shipwrecks, boats, helicopters and a train.<br />
+    <td width="33%" align="center" valign="top">
+      <a href="https://blockparty.orbixstudio.dev/"><img width="254" src="https://orbixstudio.dev/assets/products/blockparty.jpg" alt="BlockParty" /></a>
+      <br /><b>BlockParty</b><br />
+      <sub>Multiplayer block sandbox with 15 modes</sub><br />
+      <b><a href="https://blockparty.orbixstudio.dev/">▶ Play</a></b> · <a href="https://github.com/krishnasaigaruda/blockparty">Code</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://stormfallseason2.orbixstudio.dev/stormfall"><img width="254" src="https://orbixstudio.dev/assets/clips/hd/s2.jpg" alt="Stormfall Season 2" /></a>
+      <br /><b>Stormfall Season 2</b><br />
+      <sub>Tropical battle royale, 50-player matches</sub><br />
       <b><a href="https://stormfallseason2.orbixstudio.dev/stormfall">▶ Play</a></b> · <a href="https://github.com/krishnasaigaruda/stormfallIO-Season2">Code</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://physicscraft.orbixstudio.dev/"><img width="100%" src="https://orbixstudio.dev/assets/products/phys.jpg" alt="PhysicsCraft gameplay" /></a>
+    <td width="33%" align="center" valign="top">
+      <a href="https://physicscraft.orbixstudio.dev/"><img width="254" src="https://orbixstudio.dev/assets/products/phys.jpg" alt="PhysicsCraft" /></a>
       <br /><b>PhysicsCraft</b><br />
-      A physics and chemistry sandbox. Drop any of the 118 elements into a Japanese garden and watch them burn, flow, react or explode.<br />
+      <sub>Physics sandbox with all 118 elements</sub><br />
       <b><a href="https://physicscraft.orbixstudio.dev/">▶ Play</a></b> · <a href="https://github.com/krishnasaigaruda/Physicscraft">Code</a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://stormfall-io.orbixstudio.dev/stormfall"><img width="100%" src="https://orbixstudio.dev/assets/products/storm.jpg" alt="Stormfall IO gameplay" /></a>
+    <td width="33%" align="center" valign="top">
+      <a href="https://stormfall-io.orbixstudio.dev/stormfall"><img width="254" src="https://orbixstudio.dev/assets/products/storm.jpg" alt="Stormfall IO" /></a>
       <br /><b>Stormfall IO</b><br />
-      The original. Loot, build and outlast the storm against 30 players, or play Hunger Games, Team Deathmatch or your own map.<br />
+      <sub>The original: loot, build, outlast the storm</sub><br />
       <b><a href="https://stormfall-io.orbixstudio.dev/stormfall">▶ Play</a></b> · <a href="https://github.com/krishnasaigaruda/StormFallIO">Code</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://bedwars.orbixstudio.dev/"><img width="100%" src="https://orbixstudio.dev/assets/products/bed.jpg" alt="Bedwars gameplay" /></a>
+    <td width="33%" align="center" valign="top">
+      <a href="https://bedwars.orbixstudio.dev/"><img width="254" src="https://orbixstudio.dev/assets/products/bed.jpg" alt="Bedwars" /></a>
       <br /><b>Bedwars</b><br />
-      Protect your bed, break everyone else's and be the last team standing. Play Solo to Squads, or practise against bots.<br />
+      <sub>Guard your bed and break the rest</sub><br />
       <b><a href="https://bedwars.orbixstudio.dev/">▶ Play</a></b> · <a href="https://github.com/krishnasaigaruda/Bedwars">Code</a>
+    </td>
+    <td width="33%" align="center" valign="middle">
+      <a href="https://orbixstudio.dev/games/"><img width="80" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f389/512.gif" alt="" /></a>
+      <br /><b>All games</b><br />
+      <sub>Pick one and jump in</sub><br />
+      <b><a href="https://orbixstudio.dev/games/">▶ Browse</a></b>
     </td>
   </tr>
 </table>
 
-## 🛠️ Tools and creator kits
+<img align="right" width="56" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" alt="" />
+
+## <img width="28" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" alt="" /> Tools
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://threepremade.orbixstudio.dev/shop/"><img width="100%" src="https://orbixstudio.dev/assets/products/premade.jpg" alt="three-premade model shop" /></a>
-      <br /><b>three-premade</b><br />
-      31,000+ free, ready-made models for three.js. They're animated, recolorable and exportable to <code>.glb</code>.<br />
-      <b><a href="https://threepremade.orbixstudio.dev/shop/">▶ Browse</a></b> · <a href="https://www.npmjs.com/package/three-premade">npm</a> · <a href="https://github.com/krishnasaigaruda/ModelslibraryThree.js">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://easyengine.orbixstudio.dev/"><img width="100%" src="https://orbixstudio.dev/assets/products/ege.jpg" alt="Easy Game Engine editor" /></a>
+    <td width="33%" align="center" valign="top">
+      <a href="https://easyengine.orbixstudio.dev/"><img width="254" src="https://orbixstudio.dev/assets/products/ege.jpg" alt="Easy Game Engine" /></a>
       <br /><b>Easy Game Engine</b><br />
-      A 2D and 3D game editor for complete beginners. Drag in models, add behaviors, press Play and export to the web.<br />
+      <sub>Make 2D and 3D games, no experience</sub><br />
       <b><a href="https://easyengine.orbixstudio.dev/">▶ Open</a></b> · <a href="https://github.com/krishnasaigaruda/Easygameengine">Code</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://toolshub.orbixstudio.dev"><img width="254" src="https://orbixstudio.dev/assets/products/tools.jpg" alt="Tools Hub" /></a>
+      <br /><b>Tools Hub</b><br />
+      <sub>60+ everyday tools in one place</sub><br />
+      <b><a href="https://toolshub.orbixstudio.dev">▶ Open</a></b> · <a href="https://github.com/krishnasaigaruda/Tools-Hub">Code</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://convertfile.orbixstudio.dev/"><img width="254" src="https://orbixstudio.dev/assets/products/conv.jpg" alt="ConvertFile" /></a>
+      <br /><b>ConvertFile</b><br />
+      <sub>Convert almost any file, with no uploads</sub><br />
+      <b><a href="https://convertfile.orbixstudio.dev/">▶ Open</a></b> · <a href="https://github.com/krishnasaigaruda/ConvertFile">Code</a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://toolshub.orbixstudio.dev"><img width="100%" src="https://orbixstudio.dev/assets/products/tools.jpg" alt="Tools Hub home screen" /></a>
-      <br /><b>Tools Hub</b><br />
-      60+ everyday tools in one place: documents, spreadsheets, slides, whiteboard, image editor, timers, calculators and more.<br />
-      <b><a href="https://toolshub.orbixstudio.dev">▶ Open</a></b> · <a href="https://github.com/krishnasaigaruda/Tools-Hub">Code</a>
+    <td width="33%" align="center" valign="top">
+      <a href="https://driftweb.orbixstudio.dev/"><img width="254" src="https://orbixstudio.dev/assets/demos/driftbrowser.jpg" alt="DriftBrowser Web" /></a>
+      <br /><b>DriftBrowser Web</b><br />
+      <sub>Demo of my web browser, with built-in AI</sub><br />
+      <b><a href="https://driftweb.orbixstudio.dev/">▶ Try</a></b> · <a href="https://github.com/krishnasaigaruda/Driftbrowser_web_demo">Code</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://convertfile.orbixstudio.dev/"><img width="100%" src="https://orbixstudio.dev/assets/products/conv.jpg" alt="ConvertFile home screen" /></a>
-      <br /><b>ConvertFile</b><br />
-      Converts documents, images, video, audio, e-books, archives, CAD and 3D files without uploading them anywhere.<br />
-      <b><a href="https://convertfile.orbixstudio.dev/">▶ Open</a></b> · <a href="https://github.com/krishnasaigaruda/ConvertFile">Code</a>
+    <td width="33%" align="center" valign="top">
+      <a href="https://threepremade.orbixstudio.dev/shop/"><img width="254" src="https://orbixstudio.dev/assets/products/premade.jpg" alt="three-premade" /></a>
+      <br /><b>three-premade</b><br />
+      <sub>31,000+ free three.js models</sub><br />
+      <b><a href="https://threepremade.orbixstudio.dev/shop/">▶ Browse</a></b> · <a href="https://github.com/krishnasaigaruda/ModelslibraryThree.js">Code</a>
+    </td>
+    <td width="33%" align="center" valign="middle">
+      <a href="https://orbixstudio.dev/"><img width="80" src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" alt="" /></a>
+      <br /><b>Everything</b><br />
+      <sub>Every Orbix product, all free</sub><br />
+      <b><a href="https://orbixstudio.dev/">▶ Explore</a></b>
     </td>
   </tr>
 </table>
 
-**Put a car in your three.js scene:**
+<img align="right" width="56" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f308/512.gif" alt="" />
+
+## <img width="28" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e6/512.gif" alt="" /> Packages
+
+**[three-premade](https://www.npmjs.com/package/three-premade)**: put a car in your three.js scene.
 
 ```bash
 npm install three-premade three
@@ -97,20 +130,22 @@ const car = await createObject('car', { variant: 'minivan', color: 'blue' });
 scene.add(car);
 ```
 
-## 🔮 Coming soon
+<img align="right" width="56" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6f8/512.gif" alt="" />
+
+## <img width="28" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" alt="" /> Coming soon
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| **DriftBrowser** | A full web browser. The web demo already has real tabs, bookmarks, Drift Search and built-in AI. | [▶ Try the demo](https://driftweb.orbixstudio.dev/) · [Code](https://github.com/krishnasaigaruda/Driftbrowser_web_demo) |
-| **Creator Studio** | A creative suite in one tab. The video editor comes first, with 95 transitions, 76 effects and 106 LUTs. | Building |
-| **AI Studio** | An AI workspace. First up is PolyPrint 1, a model built from scratch that turns text or a picture into a low-poly 3D model. | Training |
+| **DriftBrowser** | The full web browser behind the demo | Building |
+| **Creator Studio** | A creative suite in one tab, video editor first | Building |
+| **AI Studio** | Turns text or a picture into a 3D model | Training |
 
-See what's next on the [coming soon page](https://orbixstudio.dev/coming-soon/).
+<img align="right" width="56" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f996/512.gif" alt="" />
 
-## 🧪 More projects
+## <img width="28" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif" alt="" /> More projects
 
-<details open>
-<summary><b>Apps and utilities</b></summary>
+<details>
+<summary><b>10 apps and utilities</b> (click to open)</summary>
 <br />
 
 | Project | What it does |
@@ -128,8 +163,8 @@ See what's next on the [coming soon page](https://orbixstudio.dev/coming-soon/).
 
 </details>
 
-<details open>
-<summary><b>More games</b></summary>
+<details>
+<summary><b>4 more games</b> (click to open)</summary>
 <br />
 
 | Game | What it is |
@@ -141,17 +176,14 @@ See what's next on the [coming soon page](https://orbixstudio.dev/coming-soon/).
 
 </details>
 
-## 🧰 Built with
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,threejs,react,html,css,vite,nodejs,python,docker" alt="JavaScript, TypeScript, Three.js, React, HTML, CSS, Vite, Node.js, Python and Docker" />
-</p>
-
 <div align="center">
 
-**Found a bug or have an idea?** Open an issue on the project's repo or [get in touch](https://orbixstudio.dev/contact.html).<br />
-If you like something here, a ⭐ on its repo helps other people find it.
+<br />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:06B6D4,100:F97316&height=100&section=footer" alt="" />
+<img src="https://skillicons.dev/icons?i=js,ts,threejs,react,html,css,vite,nodejs,python,docker" height="36" alt="JavaScript, TypeScript, Three.js, React, HTML, CSS, Vite, Node.js, Python and Docker" />
+
+<img width="40" src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" alt="" />
+
+**Bug or idea?** [Get in touch](https://orbixstudio.dev/contact.html). Like something? Give its repo a ⭐
 
 </div>
